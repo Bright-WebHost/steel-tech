@@ -21,7 +21,7 @@ export const COMPANY = {
   name: "Steel Tech",
   tagline: "Commercial Kitchen Equipments & Fabrications",
   description:
-    "Manufacturer of premium commercial kitchen equipment and custom steel fabrications. Trusted by restaurants, hotels, and catering businesses across Mangalore and beyond.",
+    "Manufacturer of reliable commercial kitchen equipment and custom steel fabrications. Proudly serving restaurants, hotels, and catering businesses in Mangalore since 2018.",
   phone: "+91 7022656578",
   whatsapp: "917022656578",
   whatsappLink: "https://wa.me/917022656578",
@@ -37,7 +37,7 @@ export const COMPANY = {
   fullAddress:
     "Opp. Kannur English Medium School, Adyar Kannur, Mangalore - 575007",
   stats: {
-    yearsExperience: 10,
+    yearsExperience: 8,
     productsDelivered: 500,
     happyClients: 200,
     productRange: 20,

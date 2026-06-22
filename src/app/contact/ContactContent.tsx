@@ -43,30 +43,24 @@ export default function ContactContent() {
             </div>
           </div>
 
-          {/* Map Placeholder */}
+          {/* Real Google Maps Embed */}
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             whileInView={{ opacity: 1, y: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.4 }}
-            className="mt-16 rounded-lg overflow-hidden border border-steel-light h-[300px] bg-bg-alt flex items-center justify-center"
+            className="mt-16 rounded-lg overflow-hidden border border-steel-light h-[400px] bg-bg-alt"
           >
-            <div className="text-center">
-              <p className="text-base font-semibold text-navy">
-                Opp. Kannur English Medium School
-              </p>
-              <p className="text-sm text-text-muted mt-1">
-                Adyar Kannur, Mangalore - 575007
-              </p>
-              <a
-                href="https://maps.google.com/?q=Adyar+Kannur+Mangalore+575007"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-block mt-4 px-5 py-2 bg-navy text-white text-sm font-medium rounded hover:bg-navy-light transition-colors"
-              >
-                Open in Google Maps
-              </a>
-            </div>
+            <iframe
+              src="https://maps.google.com/maps?q=Adyar+Kannur,+Mangalore+-+575007&t=&z=15&ie=UTF8&iwloc=&output=embed"
+              width="100%"
+              height="100%"
+              style={{ border: 0 }}
+              allowFullScreen={false}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Steel Tech Location"
+            ></iframe>
           </motion.div>
         </div>
       </section>

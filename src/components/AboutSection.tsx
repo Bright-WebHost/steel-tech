@@ -1,6 +1,6 @@
 "use client";
 
-import { COMPANY, PRODUCT_IMAGES } from "@/lib/data";
+import { PRODUCT_IMAGES } from "@/lib/data";
 import { useSmoothText } from "@/hooks/useSmoothText";
 
 export default function AboutSection() {
@@ -16,7 +16,7 @@ export default function AboutSection() {
         {/* ================= LEFT COLUMN ================= */}
         <div className="space-y-5">
 
-          <h2 className="smooth-text max-w-xl text-4xl font-bold leading-tight text-navy font-[var(--font-display)]">
+          <h2 className="smooth-text max-w-xl text-3xl sm:text-4xl font-bold leading-tight text-navy font-[var(--font-display)]">
             Trusted Kitchen Equipment
             <br />Manufacturer in Mangalore
           </h2>
@@ -24,48 +24,33 @@ export default function AboutSection() {
           <div className="smooth-text h-[3px] w-14 bg-blue" />
 
           <p className="smooth-text max-w-xl text-base leading-relaxed text-text-secondary">
-            Steel Tech delivers premium-grade, exceptionally durable commercial
-            stainless steel kitchen equipment — built with precision from our
-            advanced fabrication facility in Adyar Kannur, Mangalore.
+            Since 2018, Steel Tech has been building reliable, high-quality stainless steel kitchen equipment. We make everything right here in our workshop in Adyar Kannur, Mangalore.
           </p>
 
           <p className="smooth-text max-w-xl text-base leading-relaxed text-text-secondary">
-            Our specialization includes custom commercial kitchen setups for
-            restaurants, hotels, bakeries, school canteens, and catering
-            businesses. Every piece is crafted with SS 304 food-grade stainless
-            steel for hygiene, durability, and decades of reliable performance.
+            We supply custom kitchen setups for restaurants, bakeries, school canteens, and caterers. By using strong SS 304 food-grade stainless steel, we ensure our products last for years and keep your kitchen clean and efficient.
           </p>
         </div>
 
-        {/* ================= RIGHT COLUMN (CREATIVE COLLAGE) ================= */}
-        <div className="relative h-[350px] sm:h-[450px] lg:h-[600px] w-full mt-10 lg:mt-0">
+        {/* ================= RIGHT COLUMN (SIMPLER IMAGE PRESENTATION) ================= */}
+        <div className="relative h-[300px] sm:h-[400px] w-full mt-10 lg:mt-0">
           
-          {/* Decorative Background Elements */}
-          <div className="absolute top-[10%] right-[10%] w-[60%] h-[70%] bg-blue/5 rounded-2xl -rotate-6 transition-transform hover:rotate-0 duration-500" />
-          <div className="absolute top-[15%] right-[5%] w-24 h-24 bg-navy/10 rounded-full blur-xl" />
-
-          {/* MAIN TALL IMAGE (Back right) */}
-          <div className="absolute top-0 right-0 w-[75%] h-[80%] rounded-2xl overflow-hidden bg-navy shadow-2xl z-10 hover:-translate-y-2 transition-transform duration-500">
-            <div className="absolute inset-0 bg-gradient-to-tr from-navy via-navy-light to-navy" />
+          <div className="absolute top-0 right-0 w-[90%] h-[90%] rounded-xl overflow-hidden bg-white shadow-md z-10 border border-steel-light">
             <img
               src={PRODUCT_IMAGES["shawarma-machine"]}
               alt="Steel Tech shawarma machine"
-              className="w-full h-full object-contain p-8 relative z-[1]"
+              className="w-full h-full object-contain p-6"
             />
           </div>
 
-          {/* SECONDARY LANDSCAPE IMAGE (Front left overlapping) */}
-          <div className="absolute bottom-0 left-0 w-[65%] h-[45%] rounded-2xl overflow-hidden bg-white shadow-[0_20px_50px_rgba(15,31,61,0.15)] z-20 border-8 border-bg-alt hover:scale-105 transition-transform duration-500">
-            <div className="absolute inset-0 bg-gradient-to-tr from-white to-steel-light/30" />
+          <div className="absolute bottom-0 left-0 w-[50%] h-[50%] rounded-xl overflow-hidden bg-white shadow-lg z-20 border-4 border-bg-alt">
             <img
               src={PRODUCT_IMAGES["cooking-range-multi"]}
               alt="Steel Tech commercial cooking range"
-              className="w-full h-full object-contain p-6 relative z-[1]"
+              className="w-full h-full object-contain p-4"
             />
           </div>
-
-          {/* Accent Dots/Square */}
-          <div className="absolute -bottom-6 right-12 h-16 w-16 bg-blue rounded-tl-3xl rounded-br-3xl z-30" />
+          
         </div>
 
       </div>
