@@ -4,6 +4,7 @@ import "./globals.css";
 import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import SmoothScrollProvider from "@/components/SmoothScrollProvider";
+import { Toaster } from "sonner";
 
 const inter = Inter({
   variable: "--font-sans",
@@ -52,11 +53,12 @@ export default function RootLayout({
       lang="en"
       className={`${inter.variable} ${outfit.variable} antialiased`}
     >
-      <body className="flex flex-col font-[var(--font-sans)]">
+      <body className="flex flex-col font-[var(--font-sans)] overflow-x-hidden">
         <SmoothScrollProvider>
           <Navbar />
           <main className="flex-1">{children}</main>
           <Footer />
+          <Toaster position="top-center" richColors />
         </SmoothScrollProvider>
       </body>
     </html>

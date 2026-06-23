@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { Send, Loader2, CheckCircle } from "lucide-react";
+import { toast } from "sonner";
 
 export default function ContactForm() {
   const [formData, setFormData] = useState({
@@ -18,6 +19,7 @@ export default function ContactForm() {
     setStatus("sending");
     setTimeout(() => {
       setStatus("sent");
+      toast.success("Message sent successfully! We will get back to you soon.");
       setFormData({ name: "", email: "", phone: "", subject: "", message: "" });
       setTimeout(() => setStatus("idle"), 3000);
     }, 1500);
@@ -30,7 +32,7 @@ export default function ContactForm() {
   };
 
   const inputClass =
-    "w-full px-4 py-3 bg-white border border-steel-light rounded text-sm text-text focus:outline-none focus:border-blue transition-colors placeholder:text-text-muted";
+    "w-full px-4 py-3 bg-white border border-steel-light rounded text-sm text-text focus:outline-none focus:border-blue focus:ring-4 focus:ring-blue/10 transition-all duration-300 placeholder:text-text-muted";
 
   return (
     <form onSubmit={handleSubmit}>
